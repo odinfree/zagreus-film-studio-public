@@ -1,22 +1,29 @@
 # Zagreus Film Studio (public reference copy)
 
 Zagreus is a small AI film studio run by coding agents under written rules.
-This repository is a public extract of its setup: the operating rules the
-agents read, the governance records behind those rules, the production
-contract, the studio's own gate skill, and the audit and transaction scripts
-that enforce them.
+This public copy includes the production contract and the scripts that
+check the agents' work. The full pipeline depends on private project files
+and separately installed skills.
 
-It is a reference copy, not a working checkout. The private studio
-repository also holds the productions themselves and the vendored upstream
-skills, and several scripts here expect those files. See "What is not here"
-below.
+## Sample film · The Owl's Hour
 
-This repository documents the studio setup. It does not contain the files,
-prompts, or run records of any individual film, and the stack table below
-lists the studio's standing model routes, not the pipeline of one particular
-video.
+Fly through a goldfinch's eye into Hieronymus Bosch's *The Garden of Earthly
+Delights*. Watch the owl when the drums kick in at 0:48.
+
+<a href="https://raw.githubusercontent.com/odinfree/zagreus-film-studio-public/main/samples/the-owls-hour/the-owls-hour.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="samples/the-owls-hour/garden.jpg">
+    <img src="samples/the-owls-hour/flight.webp" width="704" alt="Open the film. The camera passes through the painted goldfinch's eye to a lake between a giant cherry and a strawberry.">
+  </picture>
+</a>
+
+**[Full film with sound](https://raw.githubusercontent.com/odinfree/zagreus-film-studio-public/main/samples/the-owls-hour/the-owls-hour.mp4)** · 1:36 · 1080p MP4 · 48 MB
+
+[How the owl shot works](samples/the-owls-hour/README.md) · [Film credits](samples/the-owls-hour/README.md#credits)
 
 ## The stack
+
+The table lists the studio defaults. Individual films can use a different mix of tools.
 
 | Role | Model or tool | Access |
 |---|---|---|
@@ -66,6 +73,7 @@ The studio adds a layer on top without editing those skills:
 
 | Path | What it is |
 |---|---|
+| [`samples/the-owls-hour/`](samples/the-owls-hour/) | The full Bosch film, a short preview and production notes |
 | `AGENTS.md`, `CLAUDE.md` | The operating rules every agent session reads first (identical files) |
 | `.storm/` | The active baseline pointer and its manifest |
 | `docs/governance/` | The article baseline, the decision-record process, and ten decision records |
@@ -79,8 +87,8 @@ The studio adds a layer on top without editing those skills:
 
 ## What is not here
 
-- Productions: characters, passports, reference images, prompts, generated
-  media, receipts, reviews, and cuts.
+- Working production files, including character assets, passports, reference
+  images, prompts, raw clips, receipts, reviews and edit timelines.
 - Product-specific context, scripts, and claims.
 - Rights and consent records, and anything that identifies a person.
 - The vendored upstream skills. Their repositories do not publish a license
@@ -89,17 +97,17 @@ The studio adds a layer on top without editing those skills:
 - Decision records DR-0005, DR-0006, and everything after DR-0012, and the
   per-shot scripts and tests. Most of these are tied to specific productions
   or to the private repository itself.
-- Git history. This copy starts from a single commit.
+- The private studio's Git history.
 
 Some files differ from their private originals. `AGENTS.md` and `CLAUDE.md`
 omit two production-specific sections. `docs/production-contract.md` and the
 overlay `SKILL.md` have character-specific references removed, and the lock
 file hash for the overlay skill was recomputed to match. This README,
 `tooling/README.md`, and `tooling/THIRD_PARTY_NOTICES.md` were rewritten for
-the public copy. Everything else is copied unchanged, so the documents and
-scripts still mention decision records, scripts, and files that exist only in
-the private repository. Older records use the project's former name, Storm
-Studio.
+the public copy. The sample film has its own folder. The remaining studio
+files are copied unchanged, so some documents and scripts still refer to
+files that exist only in the private repository. Older records use the
+project's former name, Storm Studio.
 
 ## Running what is here
 
@@ -119,5 +127,6 @@ the one command that needs it.
 
 ## License
 
-MIT. See `LICENSE`. Third-party projects named here remain under their own
-terms.
+The [MIT license](LICENSE) covers the studio software and documentation.
+The sample film and its previews are separate from that license.
+Third-party projects named here remain under their own terms.
