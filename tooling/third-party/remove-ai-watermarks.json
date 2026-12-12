@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "remove-ai-watermarks",
+  "purpose": "Identify AI provenance signals and, after a separate governed authorization, clean eligible owner-controlled media.",
+  "status": "candidate_tooling",
+  "default_operation": "identify_only",
+  "fork": {
+    "repository": "odinfree/remove-ai-watermarks",
+    "url": "https://github.com/odinfree/remove-ai-watermarks",
+    "default_branch": "main"
+  },
+  "upstream": {
+    "repository": "wiltodelta/remove-ai-watermarks",
+    "url": "https://github.com/wiltodelta/remove-ai-watermarks",
+    "revision": "0d11e4099c685736b3e698545316d37afaa8a202",
+    "revision_date": "2026-08-25T19:44:05Z",
+    "package_version": "0.28.1"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "license_url": "https://github.com/wiltodelta/remove-ai-watermarks/blob/0d11e4099c685736b3e698545316d37afaa8a202/LICENSE"
+  },
+  "runtime": {
+    "python": ">=3.11,<3.15",
+    "base_dependencies": ["pillow", "piexif", "click", "python-dotenv", "c2pa-python"],
+    "optional_video_dependencies": ["numpy", "opencv-python-headless", "av", "ffmpeg"],
+    "invisible_removal": "CUDA-only and prohibited by the current integration"
+  },
+  "allowed_without_new_authorization": ["identify"],
+  "requires_explicit_cleanup_authorization": [
+    "visible mark removal",
+    "metadata removal",
+    "region erase",
+    "video cleaning"
+  ],
+  "prohibited": [
+    "third-party copyright or ownership watermark removal",
+    "stock or marketplace preview watermark removal",
+    "required legal or platform disclosure evasion",
+    "fraud or deceptive provenance claims",
+    "invisible watermark removal",
+    "in-place overwrite of source media",
+    "publication without the normal publication gate"
+  ],
+  "production_approved": false,
+  "publication_authority": false,
+  "captured_at": "2026-08-25"
+}

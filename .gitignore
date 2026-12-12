@@ -1,0 +1,44 @@
+# Credentials and local authentication
+.env
+.env.*
+!.env.example
+**/api_key
+**/credentials.json
+**/secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+id_rsa*
+id_ed25519*
+
+# Operating-system and editor state
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Language and package caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+.npm/
+
+# Explicitly disposable local working areas
+/tmp/
+/cache/
+/scratch/
+/previews/
+*.tmp
+*.temp
+
+# Keep governed assets, prompts, generations, selects, logs, and manifests tracked.

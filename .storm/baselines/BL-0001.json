@@ -1,0 +1,67 @@
+{
+  "id": "BL-0001",
+  "version": "1.0",
+  "status": "active",
+  "captured_at": "2026-08-23",
+  "article_date": "2026-08-16",
+  "sources": {
+    "post": "https://x.com/EXM7777/status/2088992368695628159",
+    "article": "https://x.com/i/article/2088992361707896832"
+  },
+  "baseline_document": "docs/governance/article-baseline-v1.0.md",
+  "baseline_document_sha256": "e8501e5fd3433488434bf81f16c0b9edf91a153ab973260d1bd72790e0ff2df0",
+  "implementation_repository": {
+    "url": "https://github.com/machina-exm/film-studio-skills",
+    "commit": "314517381b1be72c1404c068a9e37a064ec4215c"
+  },
+  "scope": "Machina article workflow plus its seven user-selected implementation skills",
+  "chain": [
+    "setup",
+    "studio-init",
+    "film-breakdown",
+    "reference-board",
+    "asset-passport",
+    "stress-test",
+    "shot-prompt"
+  ],
+  "invariants": [
+    "assets_lock_before_scene_generation",
+    "one_asset_one_passport",
+    "canonical_descriptors_remain_verbatim",
+    "state_variants_are_separate_assets",
+    "one_action_per_clip",
+    "one_line_changes_between_prompt_attempts",
+    "every_attempt_is_logged",
+    "only_approved_selects_enter_edit"
+  ],
+  "skill_files": {
+    "setup": {
+      "path": "~/.codex/skills/setup/SKILL.md",
+      "sha256": "f16ef3314708aeb21d6a7c381c035b80e56807e3ce8073da820ce7f6eab23bc8"
+    },
+    "studio-init": {
+      "path": "~/.codex/skills/studio-init/SKILL.md",
+      "sha256": "fa55e9e7f9c152ee650824171c445803a3ea1f0fa6d978b0c9e4eeb7db8e3d36"
+    },
+    "film-breakdown": {
+      "path": "~/.codex/skills/film-breakdown/SKILL.md",
+      "sha256": "c5af73d96f1ee5586893fe49c495742a931a5a9a9b8ad9a744156ce0bffca30b"
+    },
+    "reference-board": {
+      "path": "~/.codex/skills/reference-board/SKILL.md",
+      "sha256": "889f224acfa8ea20fc33648e2cf62b61d1271d4b5c9c4a819e32b6e9d185cd31"
+    },
+    "asset-passport": {
+      "path": "~/.codex/skills/asset-passport/SKILL.md",
+      "sha256": "ec7697e345228c89dcced4abef6bb4f10dd04426450bd517a30f88c36841940c"
+    },
+    "stress-test": {
+      "path": "~/.codex/skills/stress-test/SKILL.md",
+      "sha256": "6bf40841cf302d62f514a157bd9986f7c298fd15ae8590ad2fe4abb3bdf477d8"
+    },
+    "shot-prompt": {
+      "path": "~/.codex/skills/shot-prompt/SKILL.md",
+      "sha256": "af33f9da34bd2c78b7c31ac7e69e1d9ad1ad1e368495da156d6ef902e7b4b445"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+av==18.1.0
+ctranslate2==4.8.1
+faster-whisper==1.2.1
+huggingface_hub==1.29.0
+numpy==2.5.2
+pillow==12.3.0
+pycaps @ git+https://github.com/odinfree/pycaps@68a6843bbd3f7d0ea33047ffb1045d978a7671c4
+requests==2.34.2
+tokenizers==0.23.1

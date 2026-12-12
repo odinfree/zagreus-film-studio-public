@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-08-24",
+  "checkpoint": "production-gates-2026-08-24",
+  "digest_algorithm": "sha256 over each sorted relative POSIX path + NUL + file bytes + NUL",
+  "skills": {
+    "asset-passport": {
+      "tree_sha256": "5a916a19a7e5cc7599194a4b8491722ad8d18aefc8d69673d76da86425a4e858",
+      "skill_md_sha256": "ec7697e345228c89dcced4abef6bb4f10dd04426450bd517a30f88c36841940c",
+      "file_count": 1,
+      "source": "https://github.com/machina-exm/film-studio-skills",
+      "source_commit": "314517381b1be72c1404c068a9e37a064ec4215c",
+      "modifications": "none",
+      "source_path": "skills/asset-passport"
+    },
+    "atlas-cloud": {
+      "tree_sha256": "4213a03ed173f2a1b82b4b01c05ff0c46e9ba159276d2576411e8d53574aa25a",
+      "skill_md_sha256": "d1517e5653d7a4e4fc1098b6335e4f58220364cde501d393dc86b4dbd7761cb5",
+      "file_count": 14,
+      "source": "https://github.com/AtlasCloudAI/atlas-cloud-skills",
+      "source_commit": "87c3d2f128c3e9b96d7ed6e2ae01ab87e8432c3b",
+      "source_path": "atlas-cloud",
+      "modifications": "Zagreus operational safety, live-source, retention, and preflight hardening captured by DR-0006"
+    },
+    "film-breakdown": {
+      "tree_sha256": "7eaefb92f0febc7af46715b050a8a47b7c7cf20a93d06fefe5d9339246ebfa52",
+      "skill_md_sha256": "c5af73d96f1ee5586893fe49c495742a931a5a9a9b8ad9a744156ce0bffca30b",
+      "file_count": 1,
+      "source": "https://github.com/machina-exm/film-studio-skills",
+      "source_commit": "314517381b1be72c1404c068a9e37a064ec4215c",
+      "modifications": "none",
+      "source_path": "skills/film-breakdown"
+    },
+    "reference-board": {
+      "tree_sha256": "2cc2dad3b0be23f8391f3e2aaee0513ecd2a45a191ac0368f125efc1067dabae",
+      "skill_md_sha256": "889f224acfa8ea20fc33648e2cf62b61d1271d4b5c9c4a819e32b6e9d185cd31",
+      "file_count": 1,
+      "source": "https://github.com/machina-exm/film-studio-skills",
+      "source_commit": "314517381b1be72c1404c068a9e37a064ec4215c",
+      "modifications": "none",
+      "source_path": "skills/reference-board"
+    },
+    "seedance-2-5-skill": {
+      "tree_sha256": "7b6f9f6a750c84207efd516da9abe654fdfa450ab0cc6000dfe15a93465f147d",
+      "skill_md_sha256": "a81590552cb600b6c9099ab59ac2c3b227f25363957b12dbc4b03f3b2c9911fe",
+      "file_count": 44,
+      "source": "https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills",
+      "source_commit": "1afe46b5a261586b737d435f3b1868a89960f003",
+      "source_path": "skills/seedance-2-5-skill",
+      "modifications": "DR-0004 latest complete stable-compatible Seedance family resolver and Atlas execution hardening"
+    },
+    "setup": {
+      "tree_sha256": "e0610211bde75b28930dd05206d371a027176907eae0d23488649e5c8548ffba",
+      "skill_md_sha256": "f16ef3314708aeb21d6a7c381c035b80e56807e3ce8073da820ce7f6eab23bc8",
+      "file_count": 1,
+      "source": "https://github.com/machina-exm/film-studio-skills",
+      "source_commit": "314517381b1be72c1404c068a9e37a064ec4215c",
+      "modifications": "none",
+      "source_path": "skills/setup"
+    },
+    "shot-prompt": {
+      "tree_sha256": "bc51ad316b65cec90455b23dee599903b8ce17ed138a444a62a1efc75b761dbd",
+      "skill_md_sha256": "af33f9da34bd2c78b7c31ac7e69e1d9ad1ad1e368495da156d6ef902e7b4b445",
+      "file_count": 1,
+      "source": "https://github.com/machina-exm/film-studio-skills",
+      "source_commit": "314517381b1be72c1404c068a9e37a064ec4215c",
+      "modifications": "none",
+      "source_path": "skills/shot-prompt"
+    },
+    "stress-test": {
+      "tree_sha256": "73bce3ff37513d0467937e8fe72feac5bbe3069732af8da9522eda03dcb029bb",
+      "skill_md_sha256": "6bf40841cf302d62f514a157bd9986f7c298fd15ae8590ad2fe4abb3bdf477d8",
+      "file_count": 1,
+      "source": "https://github.com/machina-exm/film-studio-skills",
+      "source_commit": "314517381b1be72c1404c068a9e37a064ec4215c",
+      "modifications": "none",
+      "source_path": "skills/stress-test"
+    },
+    "studio-init": {
+      "tree_sha256": "17d91c21be76ac045a47d9aab36b257b51fce00e036623c0d2ab0d5101fcb2fa",
+      "skill_md_sha256": "fa55e9e7f9c152ee650824171c445803a3ea1f0fa6d978b0c9e4eeb7db8e3d36",
+      "file_count": 1,
+      "source": "https://github.com/machina-exm/film-studio-skills",
+      "source_commit": "314517381b1be72c1404c068a9e37a064ec4215c",
+      "modifications": "none",
+      "source_path": "skills/studio-init"
+    },
+    "universal-video-prompt-skill": {
+      "tree_sha256": "06a8947d0f6a4ab7bb7f317e86e35e97026828c37a4ed409f7c1f0a6a0ccca05",
+      "skill_md_sha256": "a521c6ce7dd2aa00f8ee65c4a1b49bb5b3d887273f7a8bdbd3c0cc96c0ac03a6",
+      "file_count": 17,
+      "source": "https://github.com/AtlasCloudAI/atlas-cloud-skills",
+      "source_commit": "87c3d2f128c3e9b96d7ed6e2ae01ab87e8432c3b",
+      "source_path": "skills/universal-video-prompt-skill",
+      "modifications": "none"
+    },
+    "zagreus-production-gate": {
+      "tree_sha256": "69b3f083761668dc7bda1c06a16e52f20e30c46617b80d75a49ae8dcc7107a03",
+      "skill_md_sha256": "8b507cda072ea16a903bed870c9844491b64436cc57f713999cdf07b0d637f59",
+      "file_count": 3,
+      "source": "local Zagreus Film Studio overlay",
+      "source_commit": null,
+      "source_path": "tooling/skills/zagreus-production-gate",
+      "modifications": "Created under DR-0007, DR-0008, DR-0009, DR-0010, DR-0011, and DR-0012; extended under DR-0071 (standing performance template law); preserves the seven BL-0001 skill snapshots"
+    }
+  }
+}

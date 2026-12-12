@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "name": "pycaps",
+  "purpose": "Render CSS-styled captions from reviewed, audio-timed subtitle files.",
+  "status": "candidate_tooling",
+  "fork": {
+    "repository": "odinfree/pycaps",
+    "url": "https://github.com/odinfree/pycaps",
+    "default_branch": "main"
+  },
+  "upstream": {
+    "repository": "francozanardi/pycaps",
+    "url": "https://github.com/francozanardi/pycaps",
+    "revision": "68a6843bbd3f7d0ea33047ffb1045d978a7671c4",
+    "revision_date": "2026-06-12T00:05:21Z"
+  },
+  "license": {
+    "spdx": "MIT",
+    "copyright": "Copyright (c) 2025 Franco Zanardi",
+    "license_url": "https://github.com/francozanardi/pycaps/blob/68a6843bbd3f7d0ea33047ffb1045d978a7671c4/LICENSE"
+  },
+  "maturity": "alpha",
+  "verified_inputs": ["srt", "vtt", "whisper_json", "pycaps_json"],
+  "production_approved": false,
+  "publication_authority": false,
+  "captured_at": "2026-08-25"
+}
